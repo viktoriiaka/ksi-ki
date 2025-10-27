@@ -1,0 +1,55 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: lightcyan;
+}
+header, footer{
+background-color: steelblue;
+color: white;
+padding: 10px;
+}
+
+article{
+    padding-top: 40px;
+    margin: 1%;
+    
+}
+@media (min-width: 800px) {
+    article{
+        width: 30%;
+    }
+    main{
+        display: flex;
+    }
+}
+@media (max-width: 800px) {
+    article{
+        width: 98%;
+        display: block;
+    }
+}
+#ar1{
+    background-color: dodgerblue;
+}
+#ar2{
+    background-color: limegreen;
+}
+#ar3{
+    background-color: darkorchid;
+}
+img{
+    width: 70%;
+}
+p{
+    padding: 20px;
+}
+table{
+    margin-left: auto;
+    margin-right: auto;
+    width: 70%;
+    border: 1px solid steelblue;
+}
+tr:hover{
+    background-color: steelblue;
+    color: white;
+}
